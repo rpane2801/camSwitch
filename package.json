@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "@jitsi/robotjs": "^0.6.22",
+    "discord.js": "^14.26.3",
+    "dotenv": "^17.4.2"
+  },
+  "name": "discordcam",
+  "version": "1.0.0",
+  "type":"module",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
